@@ -70,9 +70,9 @@
 	"dependencies": {
 		"@hono/node-server": "^2.1.11",
 		"get-port": "^7.2.0",
-		"hono": "^4.13.23",
+		"hono": "^4.13.24",
 		"open": "^11.0.4",
-		"yargs": "^18.2.0"
+		"yargs": "^18.2.1"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
@@ -80,14 +80,14 @@
 		"@types/node": "^26.6.11",
 		"@types/yargs": "^17.0.35",
 		"eslint": "^10.16.0",
-		"eslint-config-prettier": "^10.1.9",
-		"jsr": "^0.14.3",
+		"eslint-config-prettier": "^10.2.0",
+		"jsr": "^0.16.1",
 		"npm-run-all2": "^9.1.0",
-		"prettier": "^3.10.1",
+		"prettier": "^3.10.2",
 		"rimraf": "^6.1.4",
-		"tsdown": "^0.23.7",
+		"tsdown": "^0.23.9",
 		"typescript": "^6.0.3",
-		"typescript-eslint": "^8.74.0",
+		"typescript-eslint": "^8.75.0",
 		"vitest": "^5.1.2"
 	}
 }
