@@ -27,7 +27,7 @@
 		"create-feli": "dist/create-feli-cli.js"
 	},
 	"files": [
-		"dist/create-feli-cli.js",
+		"dist/*.js",
 		"dist/template/",
 		"!dist/**/*.map",
 		"!dist/**/*.spec.*"
