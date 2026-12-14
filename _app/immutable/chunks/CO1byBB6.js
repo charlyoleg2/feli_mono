@@ -1,0 +1,1 @@
+import{A as e}from"./B_fUUwn2.js";e();
